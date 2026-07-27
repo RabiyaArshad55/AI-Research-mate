@@ -371,13 +371,11 @@ This project is licensed under the **MIT License**. See the [LICENSE](./LICENSE)
 
 ## 👤 Author
 
-**Your Name**
+**Rabiya Arshad**
 Full-Stack Developer | AI Engineer
 
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [@your-username](https://github.com/your-username)
-- 📧 Email: your.email@example.com
+
+- 📧 Email: rabiya.arshad.55@gmail.com
 
 ---
 
