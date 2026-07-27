@@ -1,0 +1,6 @@
+{
+  "name": "AI Research Mate",
+  "description": "Production-level AI Research Assistant for research paper analysis, RAG Q&A, document understanding, and automated PDF report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
